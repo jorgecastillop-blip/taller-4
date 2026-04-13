@@ -1,5 +1,6 @@
 
-* {
+/* elimina todos los margenes por defecto que se hacen */
+.todaPagina {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
